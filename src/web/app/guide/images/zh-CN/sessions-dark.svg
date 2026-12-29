@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 258" width="704" height="258" role="img" aria-label="卡片 C12 是贯穿全图的线。会话一从卡片出发，梳理后留下验收标准；会话二接着技术讨论，留下 Task 和交接单，再安排子 agent 实现和验证，留下实施文档和核对记录；最后确认，留下完成结论">
+<style>
+svg{--bg:#0a0a0a;--fg:#fafafa;--sub:#a1a1a1;--hair:#303030;--l1:#2dd4bf;--l2:#b57cff;--l3:#ffa94d}
+text{font-family:"IBM Plex Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;fill:var(--fg)}
+.t{font-size:14px;font-weight:500}.s{font-size:12px;fill:var(--sub)}
+.m{font-size:11.5px;font-family:"JetBrains Mono",Menlo,Consolas,monospace;fill:var(--sub)}
+.line{stroke-width:4.5;fill:none;stroke-linecap:round;stroke-linejoin:round}.thin{stroke-width:2.5}
+.l1{stroke:var(--l1)}.l2{stroke:var(--l2)}.l3{stroke:var(--l3)}
+.f1{fill:var(--l1)}.f2{fill:var(--l2)}.f3{fill:var(--l3)}
+.no{fill:var(--bg);stroke-width:2}
+.hair{stroke:var(--hair);stroke-width:1;fill:none}
+</style>
+<text class="s" x="82.0" y="12" text-anchor="middle">会话一</text>
+<path class="l1" d="M2 24H162"/>
+<text class="s" x="445.0" y="12" text-anchor="middle">会话二</text>
+<path class="l1" d="M188 24H702"/>
+<path class="line l1" d="M6 148L44.10 109.90Q54 100 68.00 100.00L100.00 100.00Q114 100 123.90 109.90L162 148"/>
+<path class="line l1" d="M188 148L226.10 109.90Q236 100 250.00 100.00L614.00 100.00Q628 100 637.90 109.90L676 148"/>
+<path class="line l3" d="M378 148L406.10 176.10Q416 186 430.00 186.00L570.00 186.00Q584 186 593.90 176.10L622 148"/>
+<path class="line l3" d="M378 148L446.10 216.10Q456 226 470.00 226.00L530.00 226.00Q544 226 553.90 216.10L622 148"/>
+<path class="l1" d="M268 100V148"/>
+<path class="l1" d="M378 100V148"/>
+<path class="line l2" d="M2 148L702 148"/>
+<text class="t" x="84" y="54" text-anchor="middle">梳理</text>
+<text class="m" x="84" y="74" text-anchor="middle">cairn-refine</text>
+<rect class="no l1" x="77.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="268" y="54" text-anchor="middle">技术讨论</text>
+<text class="m" x="268" y="74" text-anchor="middle">cairn-plan</text>
+<rect class="no l1" x="261.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="378" y="54" text-anchor="middle">安排实现</text>
+<text class="s" x="378" y="74" text-anchor="middle">派出子 agent</text>
+<rect class="no l1" x="371.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="596" y="54" text-anchor="middle">确认</text>
+<text class="s" x="596" y="74" text-anchor="middle">和你一起核对</text>
+<rect class="no l1" x="589.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<rect class="no l3" x="464.5" y="180.5" width="11.0" height="11.0" rx="3.3"/>
+<text class="s" x="470" y="208" text-anchor="middle">实现 T31</text>
+<rect class="no l3" x="523.5" y="180.5" width="11.0" height="11.0" rx="3.3"/>
+<text class="s" x="529" y="208" text-anchor="middle">验证 T31</text>
+<rect class="no l3" x="464.5" y="220.5" width="11.0" height="11.0" rx="3.3"/>
+<text class="s" x="470" y="248" text-anchor="middle">实现 T32</text>
+<rect class="no l3" x="523.5" y="220.5" width="11.0" height="11.0" rx="3.3"/>
+<text class="s" x="529" y="248" text-anchor="middle">验证 T32</text>
+<text class="s" x="162" y="174" text-anchor="middle">验收标准</text>
+<text class="s" x="268" y="174" text-anchor="middle">Task、交接单</text>
+<text class="s" x="584" y="134" text-anchor="middle">实施文档、核对记录</text>
+<text class="s" x="676" y="174" text-anchor="middle">完成结论</text>
+<rect class="no l2" x="155.5" y="141.5" width="13.0" height="13.0" rx="3.9"/>
+<rect class="no l2" x="261.5" y="141.5" width="13.0" height="13.0" rx="3.9"/>
+<rect class="no l2" x="615.5" y="141.5" width="13.0" height="13.0" rx="3.9"/>
+<rect class="no l2" x="669.5" y="141.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="2" y="174" text-anchor="start">卡片 C12</text>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "..",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "lib": ["es2023", "esnext.disposable", "dom", "dom.iterable"],
+    "customConditions": ["source"]
+  },
+  "include": [".", "../src", "../vitest.config.ts"]
+}

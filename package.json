@@ -1,0 +1,116 @@
+{
+  "name": "@fan-7sz/cairn",
+  "version": "1.0.0",
+  "description": "Project management for solo developers working with AI agents",
+  "scripts": {
+    "test": "vitest",
+    "test:e2e": "playwright test",
+    "build": "shx rm -rf dist && tsc && react-router build && shx cp -R src/store/db/migrate dist/store/db/ && shx cp -R src/templates dist/",
+    "prepack": "npm run build",
+    "check": "tsc --noEmit && tsc --noEmit -p src/web/app && tsc --noEmit -p e2e",
+    "dev": "node --import tsx src/app.ts",
+    "dev:web": "react-router dev",
+    "storybook": "storybook dev -p 6006",
+    "lint": "biome check",
+    "format": "biome check --write"
+  },
+  "keywords": [
+    "project-management",
+    "cli",
+    "ai-agents",
+    "coding-agents",
+    "agent-skills",
+    "solo-developer",
+    "kanban",
+    "task-management"
+  ],
+  "author": "Fan-7SZ",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fan-7SZ/cairn.git"
+  },
+  "type": "module",
+  "imports": {
+    "#core/*.ts": {
+      "source": "./src/*.ts",
+      "default": "./dist/*.js"
+    }
+  },
+  "bin": {
+    "cairn": "dist/app.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.22"
+  },
+  "dependencies": {
+    "@clack/core": "^1.5.1",
+    "@clack/prompts": "^1.8.1",
+    "@hono/node-server": "^2.1.13",
+    "@react-router/node": "^8.5.5",
+    "@vercel/detect-agent": "^1.2.7",
+    "better-sqlite3": "^13.0.3",
+    "commander": "^15.0.0",
+    "hono": "^5.0.5",
+    "i18next": "^27.2.11",
+    "ink": "^8.0.0",
+    "ink-text-input": "^6.0.0",
+    "isbot": "^5.2.6",
+    "open": "^11.0.4",
+    "picocolors": "^1.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.5",
+    "reveal-file": "^1.0.0",
+    "string-width": "^8.3.0",
+    "wrap-ansi": "^10.0.2",
+    "write-file-atomic": "^7.0.1",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@base-ui/react": "^1.10.0",
+    "@biomejs/biome": "2.5.15",
+    "@dnd-kit/dom": "^0.5.4",
+    "@dnd-kit/react": "^0.5.4",
+    "@playwright/test": "^1.66.1",
+    "@react-router/dev": "^8.5.5",
+    "@storybook/react-vite": "^11.1.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/write-file-atomic": "^4.0.3",
+    "@vitest/coverage-v8": "^5.0.3",
+    "@xterm/headless": "^6.0.0",
+    "class-variance-authority": "^0.7.1",
+    "cn": "^0.5.2",
+    "jsdom": "^31.3.0",
+    "lucide-react": "^1.96.0",
+    "node-pty": "^1.1.0",
+    "react-markdown": "^10.1.0",
+    "react-resizable-panels": "^4.28.1",
+    "rehype-slug": "^6.0.0",
+    "remark-cjk-friendly": "^2.3.6",
+    "remark-gfm": "^4.0.1",
+    "shadcn": "^4.24.1",
+    "shiki": "^4.8.2",
+    "shx": "^0.4.0",
+    "sonner": "^2.0.8",
+    "storybook": "^11.1.0",
+    "storybook-addon-pseudo-states": "^11.1.0",
+    "strip-ansi": "^7.2.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "tw-animate-css": "^1.5.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.0.3"
+  }
+}

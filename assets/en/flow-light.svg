@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 196" width="704" height="196" role="img" aria-label="The process from idea to release: record, refine, pick, discuss, implement and verify, validate, release. Unclear ideas start as a Spike, and its results become new cards. A card that fails validation goes back to implementation or discussion">
+<style>
+svg{--bg:#fff;--fg:#0a0a0a;--sub:#737373;--hair:#e5e5e5;--l1:#00a38f;--l2:#7200c8;--l3:#f1811d}
+text{font-family:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;fill:var(--fg)}
+.t{font-size:14px;font-weight:500}.s{font-size:12px;fill:var(--sub)}
+.m{font-size:11.5px;font-family:"JetBrains Mono",Menlo,Consolas,monospace;fill:var(--sub)}
+.line{stroke-width:4.5;fill:none;stroke-linecap:round;stroke-linejoin:round}.thin{stroke-width:2.5}
+.l1{stroke:var(--l1)}.l2{stroke:var(--l2)}.l3{stroke:var(--l3)}
+.f1{fill:var(--l1)}.f2{fill:var(--l2)}.f3{fill:var(--l3)}
+.no{fill:var(--bg);stroke-width:2}
+.hair{stroke:var(--hair);stroke-width:1;fill:none}
+</style>
+<path class="line l3 thin" d="M555 100L555.00 36.00Q555 22 541.00 22.00L363.00 22.00Q349 22 349.00 36.00L349 83"/>
+<path class="f3" d="M344.5 82H353.5L349 89z"/>
+<text class="s" x="452.0" y="40" text-anchor="middle">Change the approach</text>
+<path class="line l3 thin" d="M555 100L555.00 72.00Q555 58 541.00 58.00L466.00 58.00Q452 58 452.00 72.00L452 83"/>
+<path class="f3" d="M447.5 82H456.5L452 89z"/>
+<text class="s" x="503.5" y="76" text-anchor="middle">Fix problems</text>
+<path class="line l1" d="M40 100L94.10 45.90Q104 36 118.00 36.00L132 36"/>
+<path class="line l2" d="M40 100L658 100"/>
+<rect class="no l1" x="125.5" y="29.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="148" y="35" text-anchor="start">Explore a Spike</text>
+<text class="s" x="148" y="53" text-anchor="start">Results become new cards</text>
+<rect class="no l2" x="33.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="40" y="132" text-anchor="middle">Record</text>
+<text class="s" x="40" y="151" text-anchor="middle">Card</text>
+<rect class="no l2" x="136.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="143" y="132" text-anchor="middle">Refine</text>
+<text class="s" x="143" y="151" text-anchor="middle">Acceptance criteria</text>
+<rect class="no l2" x="239.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="246" y="132" text-anchor="middle">Pick</text>
+<text class="s" x="246" y="151" text-anchor="middle">Version</text>
+<rect class="no l2" x="342.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="349" y="132" text-anchor="middle">Discuss</text>
+<text class="s" x="349" y="151" text-anchor="middle">Tasks, handoffs</text>
+<rect class="no l2" x="445.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="452" y="132" text-anchor="middle">Implement, verify</text>
+<text class="s" x="452" y="151" text-anchor="middle">Checked code</text>
+<rect class="no l2" x="548.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="555" y="132" text-anchor="middle">Validate</text>
+<text class="s" x="555" y="151" text-anchor="middle">Finished card</text>
+<rect class="no l2" x="651.5" y="93.5" width="13.0" height="13.0" rx="3.9"/>
+<text class="t" x="658" y="132" text-anchor="middle">Release</text>
+<text class="s" x="658" y="151" text-anchor="middle">Version number</text>
+<path class="hair" d="M2 168H181"/>
+<text class="s" x="91.5" y="188" text-anchor="middle">Decide what to build</text>
+<path class="hair" d="M208 168H284"/>
+<text class="s" x="246.0" y="188" text-anchor="middle">Pick a version</text>
+<path class="hair" d="M311 168H490"/>
+<text class="s" x="400.5" y="188" text-anchor="middle">Develop</text>
+<path class="hair" d="M517 168H593"/>
+<text class="s" x="555.0" y="188" text-anchor="middle">Validate</text>
+<path class="hair" d="M620 168H696"/>
+<text class="s" x="658.0" y="188" text-anchor="middle">Release</text>
+</svg>
